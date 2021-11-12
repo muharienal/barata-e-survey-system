@@ -152,6 +152,7 @@
                 </div>
                 <div class="card-body">
                     <p>Blast your Whatsapp message</p>
+                    <iframe src="https://whatsapp-api-by-me.herokuapp.com/" title="Whastapp Blast"></iframe>
                 </div>
             </div>
         </div>
