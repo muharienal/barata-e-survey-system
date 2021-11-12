@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\URL;
 
 /*
 |--------------------------------------------------------------------------
@@ -32,3 +33,5 @@ Route::middleware(['auth:sanctum', 'verified'])->get('/blast.email', function ()
     Route::group(['middleware' => 'role:superAdmin', 'prefix' => 'superAdmin', 'as' => 'superAdmin.'], function() {
         Route::resource('users', \App\Http\Controllers\SuperAdmin\UserController::class);
     });
+
+URL::forceScheme('https');
