@@ -152,7 +152,7 @@
                 </div>
                 <div class="card-body">
                     <p>Blast your Whatsapp message</p>
-                    <iframe src="https://whatsapp-api-by-me.herokuapp.com/" frameborder="0" scrolling="no" style="overflow:hidden; height:100%; width:100%; position: absolute; top: 0; left: 0; bottom: 0; right: 0;" height="100%" width="100%"></iframe>
+                    <iframe src="https://whatsapp-api-by-me.herokuapp.com/" frameborder="0" scrolling="no" style="overflow:hidden; height:100%; width:100%; position: absolute;"></iframe>
                 </div>
             </div>
         </div>
