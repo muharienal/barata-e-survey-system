@@ -25,7 +25,7 @@
                            <a href="" class="navbar-brand d-flex align-items-center mb-3">
                               <img src="{{ asset('/images/barata.png') }}" class="img-fluid gradient-main justify-content-center" alt="images">
                            </a><br>
-                           <h2 class="mb-2 text-center">Barata Employee E-Survey System</h2>
+                           <h2 class="mb-2 text-center">Barata Employee E-Survey</h2>
                            <p class="text-center">Masuk sebagai Admin untuk melanjutkan</p>
                            <form method="POST" action="{{ route('login') }}">
                            @csrf
