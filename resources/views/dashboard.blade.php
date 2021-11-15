@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-      <title>Dashboard | Barata Employee E-Survey System</title>
+      <title>Beranda | Barata Employee E-Survey System</title>
         <link rel="shortcut icon" href="{{ asset('/images/logo.png') }}" />
         <link rel="stylesheet" href="{{ asset('/css/core/libs.min.css') }}" />
         <link rel="stylesheet" href="{{ asset('/css/hope-ui.min.css?v=1.1.0') }}" />
@@ -25,7 +25,7 @@
                 <ul class="navbar-nav iq-main-menu" id="sidebar-menu">
                     <li class="nav-item static-item">
                         <a class="nav-link static-item disabled" href="#" tabindex="-1">
-                            <span class="default-icon">Home</span>
+                            <span class="default-icon">Menu Utama</span>
                             <span class="mini-icon">-</span>
                         </a>
                     </li>
@@ -37,7 +37,7 @@
                                 <path fill-rule="evenodd" clip-rule="evenodd" d="M4.53852 2H7.92449C9.32676 2 10.463 3.14585 10.463 4.55996V7.97452C10.463 9.38864 9.32676 10.5345 7.92449 10.5345H4.53852C3.13626 10.5345 2 9.38864 2 7.97452V4.55996C2 3.14585 3.13626 2 4.53852 2ZM4.53852 13.4655H7.92449C9.32676 13.4655 10.463 14.6114 10.463 16.0255V19.44C10.463 20.8532 9.32676 22 7.92449 22H4.53852C3.13626 22 2 20.8532 2 19.44V16.0255C2 14.6114 3.13626 13.4655 4.53852 13.4655ZM19.4615 13.4655H16.0755C14.6732 13.4655 13.537 14.6114 13.537 16.0255V19.44C13.537 20.8532 14.6732 22 16.0755 22H19.4615C20.8637 22 22 20.8532 22 19.44V16.0255C22 14.6114 20.8637 13.4655 19.4615 13.4655Z" fill="currentColor"></path>
                             </svg>                            
                             </i>
-                            <span class="item-name">{{ __('Dashboard') }}</span>
+                            <span class="item-name">{{ __('Beranda') }}</span>
                         </a>
                     </li>
                     @can('manage-users')
@@ -53,14 +53,14 @@
                                     <path d="M3.32156 13.5127C2.21752 13.7297 1.49225 14.1719 1.19139 14.8167C0.936203 15.3453 0.936203 15.9586 1.19139 16.4872C1.65163 17.4851 3.13531 17.8066 3.71195 17.8885C3.83104 17.9065 3.92595 17.8038 3.91342 17.6832C3.61883 14.9167 5.9621 13.6046 6.56918 13.3029C6.59425 13.2885 6.59962 13.2677 6.59694 13.2542C6.59515 13.2452 6.5853 13.2317 6.5656 13.2299C5.25294 13.2047 3.84358 13.3848 3.32156 13.5127Z" fill="currentColor"></path>
                                 </svg>                            
                             </i>
-                            <span class="item-name">{{ __('User Management') }}</span>
+                            <span class="item-name">{{ __('Atur Pengguna') }}</span>
                         </a>
                     </li>
                     @endif
                     <li><hr class="hr-horizontal"></li>
                     <li class="nav-item static-item">
                         <a class="nav-link static-item disabled" href="#" tabindex="-1">
-                            <span class="default-icon">Blast</span>
+                            <span class="default-icon">Blast Pesan</span>
                             <span class="mini-icon">-</span>
                         </a>
                     </li>
@@ -86,7 +86,7 @@
                     <li><hr class="hr-horizontal"></li>
                     <li class="nav-item static-item">
                         <a class="nav-link static-item disabled" href="#" tabindex="-1">
-                            <span class="default-icon">Account</span>
+                            <span class="default-icon">Akun</span>
                             <span class="mini-icon">-</span>
                         </a>
                     </li>
@@ -102,7 +102,7 @@
                                 <path d="M21.7787 11.4548L18.9329 8.5458C18.6388 8.2458 18.1655 8.2458 17.8723 8.5478C17.5802 8.8498 17.5811 9.3368 17.8743 9.6368L19.4335 11.2298H17.9386H9.54826C9.13434 11.2298 8.79834 11.5748 8.79834 11.9998C8.79834 12.4258 9.13434 12.7698 9.54826 12.7698H19.4335L17.8743 14.3628C17.5811 14.6628 17.5802 15.1498 17.8723 15.4518C18.0194 15.6028 18.2113 15.6788 18.4041 15.6788C18.595 15.6788 18.7868 15.6028 18.9329 15.4538L21.7787 12.5458C21.9199 12.4008 21.9998 12.2048 21.9998 11.9998C21.9998 11.7958 21.9199 11.5998 21.7787 11.4548Z" fill="currentColor"></path>                                
                             </svg>                                                                                                               
                             </i>
-                            <span class="item-name">{{ __('Logout') }}</span>
+                            <span class="item-name">{{ __('Keluar') }}</span>
                         </a>
                     </form>
                     </li>
@@ -129,8 +129,8 @@
                         <div class="col-md-12">
                             <div class="d-flex justify-content-between align-items-center flex-wrap">
                                 <div>
-                                    <h1>Hello!</h1>
-                                    <p>Welcome To Barata Employee E-Survey System</p>
+                                    <h1>Halo!</h1>
+                                    <p>Selamat Datang di Barata Employee E-Survey System</p>
                                 </div>
                             </div>
                         </div>
@@ -151,7 +151,6 @@
                     </div>
                 </div>
                 <div class="card-body">
-                    <p>Manage your Google Forms</p>
                     <a href="https://docs.google.com/forms/" target="_blank" rel="nofollow">
                         <img src="{{ asset('/images/dashboard/gforms.png') }}" alt="content" class="img-fluid w-100 h-100">
                     </a>
@@ -160,11 +159,10 @@
             <div class="card">
                 <div class="card-header d-flex justify-content-between">
                     <div class="header-title">
-                        <h4 class="card-title">Excel Help</h4>
+                        <h4 class="card-title">Bantuan Excel</h4>
                     </div>
                 </div>
                 <div class="card-body">
-                    <p>Clean your Excel data</p>
                 </div>
             </div>
         </div>
@@ -172,7 +170,7 @@
       <footer class="footer">
           <div class="footer-body">
               <div class="right-panel">
-                  ©<script>document.write(new Date().getFullYear())</script> Develop by <b> Muhammad Arienal Haq; Agung Chumaidi </b></a>.
+                  ©<script>document.write(new Date().getFullYear())</script> Pengembang by <b> Muhammad Arienal Haq; Agung Chumaidi </b></a>.
               </div>
           </div>
       </footer>

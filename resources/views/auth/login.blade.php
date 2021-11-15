@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-         <title>Login | Barata Employee E-Survey System</title>
+         <title>Masuk | Barata Employee E-Survey System</title>
          <link rel="shortcut icon" href="{{ asset('/images/logo.png') }}" />
          <link rel="stylesheet" href="{{ asset('/css/core/libs.min.css') }}" />
          <link rel="stylesheet" href="{{ asset('/css/hope-ui.min.css?v=1.1.0') }}" />
@@ -26,7 +26,7 @@
                               <img src="{{ asset('/images/barata.png') }}" class="img-fluid gradient-main justify-content-center" alt="images">
                            </a><br>
                            <h2 class="mb-2 text-center">Barata Employee E-Survey System</h2>
-                           <p class="text-center">Login as admin to continue</p>
+                           <p class="text-center">Masuk sebagai Admin untuk melanjutkan</p>
                            <form method="POST" action="{{ route('login') }}">
                            @csrf
                               <div class="row">
@@ -44,7 +44,7 @@
                                  </div>
                               </div><br>
                               <div class="d-flex justify-content-center">
-                                 <button type="login" class="btn btn-primary">{{ __('Login') }}</button>
+                                 <button type="login" class="btn btn-primary">{{ __('Masuk') }}</button>
                               </div>
                            </form>
                         </div>
@@ -69,4 +69,3 @@
          <script src="{{ asset('/js/hope-ui.js') }}" defer></script>
   </body>
 </html>
-         
