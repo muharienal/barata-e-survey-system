@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-      <title>Blast | Barata Employee E-Survey System</title>
+      <title>Whatsapp Blast | Barata Employee E-Survey System</title>
         <link rel="shortcut icon" href="{{ asset('/images/logo.png') }}" />
         <link rel="stylesheet" href="{{ asset('/css/core/libs.min.css') }}" />
         <link rel="stylesheet" href="{{ asset('/css/hope-ui.min.css?v=1.1.0') }}" />
@@ -25,7 +25,7 @@
                 <ul class="navbar-nav iq-main-menu" id="sidebar-menu">
                     <li class="nav-item static-item">
                         <a class="nav-link static-item disabled" href="#" tabindex="-1">
-                            <span class="default-icon">Home</span>
+                            <span class="default-icon">Utama</span>
                             <span class="mini-icon">-</span>
                         </a>
                     </li>
@@ -37,7 +37,7 @@
                                 <path fill-rule="evenodd" clip-rule="evenodd" d="M4.53852 2H7.92449C9.32676 2 10.463 3.14585 10.463 4.55996V7.97452C10.463 9.38864 9.32676 10.5345 7.92449 10.5345H4.53852C3.13626 10.5345 2 9.38864 2 7.97452V4.55996C2 3.14585 3.13626 2 4.53852 2ZM4.53852 13.4655H7.92449C9.32676 13.4655 10.463 14.6114 10.463 16.0255V19.44C10.463 20.8532 9.32676 22 7.92449 22H4.53852C3.13626 22 2 20.8532 2 19.44V16.0255C2 14.6114 3.13626 13.4655 4.53852 13.4655ZM19.4615 13.4655H16.0755C14.6732 13.4655 13.537 14.6114 13.537 16.0255V19.44C13.537 20.8532 14.6732 22 16.0755 22H19.4615C20.8637 22 22 20.8532 22 19.44V16.0255C22 14.6114 20.8637 13.4655 19.4615 13.4655Z" fill="currentColor"></path>
                             </svg>                            
                             </i>
-                            <span class="item-name">{{ __('Dashboard') }}</span>
+                            <span class="item-name">{{ __('Beranda') }}</span>
                         </a>
                     </li>
                     @can('manage-users')
@@ -53,7 +53,7 @@
                                     <path d="M3.32156 13.5127C2.21752 13.7297 1.49225 14.1719 1.19139 14.8167C0.936203 15.3453 0.936203 15.9586 1.19139 16.4872C1.65163 17.4851 3.13531 17.8066 3.71195 17.8885C3.83104 17.9065 3.92595 17.8038 3.91342 17.6832C3.61883 14.9167 5.9621 13.6046 6.56918 13.3029C6.59425 13.2885 6.59962 13.2677 6.59694 13.2542C6.59515 13.2452 6.5853 13.2317 6.5656 13.2299C5.25294 13.2047 3.84358 13.3848 3.32156 13.5127Z" fill="currentColor"></path>
                                 </svg>                            
                             </i>
-                            <span class="item-name">{{ __('User Management') }}</span>
+                            <span class="item-name">{{ __('Pengguna') }}</span>
                         </a>
                     </li>
                     @endif
@@ -81,12 +81,21 @@
                             </svg>                            
                             </i>
                             <span class="item-name">{{ __('Email') }}</span>
+                            <a class="nav-link " aria-current="page" href="{{ route('template.index') }}" :active="request()->routeIs('template.index')">
+                            <i class="icon">
+                            <svg width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">                                
+                                <path opacity="0.4" d="M18.8088 9.021C18.3573 9.021 17.7592 9.011 17.0146 9.011C15.1987 9.011 13.7055 7.508 13.7055 5.675V2.459C13.7055 2.206 13.5036 2 13.253 2H7.96363C5.49517 2 3.5 4.026 3.5 6.509V17.284C3.5 19.889 5.59022 22 8.16958 22H16.0463C18.5058 22 20.5 19.987 20.5 17.502V9.471C20.5 9.217 20.299 9.012 20.0475 9.013C19.6247 9.016 19.1177 9.021 18.8088 9.021Z" fill="currentColor"></path>                                
+                                <path opacity="0.4" d="M16.0842 2.56737C15.7852 2.25637 15.2632 2.47037 15.2632 2.90137V5.53837C15.2632 6.64437 16.1742 7.55437 17.2802 7.55437C17.9772 7.56237 18.9452 7.56437 19.7672 7.56237C20.1882 7.56137 20.4022 7.05837 20.1102 6.75437C19.0552 5.65737 17.1662 3.69137 16.0842 2.56737Z" fill="currentColor"></path>                                <path fill-rule="evenodd" clip-rule="evenodd" d="M8.97398 11.3877H12.359C12.77 11.3877 13.104 11.0547 13.104 10.6437C13.104 10.2327 12.77 9.89868 12.359 9.89868H8.97398C8.56298 9.89868 8.22998 10.2327 8.22998 10.6437C8.22998 11.0547 8.56298 11.3877 8.97398 11.3877ZM8.97408 16.3819H14.4181C14.8291 16.3819 15.1631 16.0489 15.1631 15.6379C15.1631 15.2269 14.8291 14.8929 14.4181 14.8929H8.97408C8.56308 14.8929 8.23008 15.2269 8.23008 15.6379C8.23008 16.0489 8.56308 16.3819 8.97408 16.3819Z" fill="currentColor"></path>                                
+                            </svg>                                                                                 
+                            </i>
+                            <span class="item-name">{{ __('Template Pesan') }}</span>
+                        </a>
                         </a>
                     </li>
                     <li><hr class="hr-horizontal"></li>
                     <li class="nav-item static-item">
                         <a class="nav-link static-item disabled" href="#" tabindex="-1">
-                            <span class="default-icon">Account</span>
+                            <span class="default-icon">Akun</span>
                             <span class="mini-icon">-</span>
                         </a>
                     </li>
@@ -102,7 +111,7 @@
                                 <path d="M21.7787 11.4548L18.9329 8.5458C18.6388 8.2458 18.1655 8.2458 17.8723 8.5478C17.5802 8.8498 17.5811 9.3368 17.8743 9.6368L19.4335 11.2298H17.9386H9.54826C9.13434 11.2298 8.79834 11.5748 8.79834 11.9998C8.79834 12.4258 9.13434 12.7698 9.54826 12.7698H19.4335L17.8743 14.3628C17.5811 14.6628 17.5802 15.1498 17.8723 15.4518C18.0194 15.6028 18.2113 15.6788 18.4041 15.6788C18.595 15.6788 18.7868 15.6028 18.9329 15.4538L21.7787 12.5458C21.9199 12.4008 21.9998 12.2048 21.9998 11.9998C21.9998 11.7958 21.9199 11.5998 21.7787 11.4548Z" fill="currentColor"></path>                                
                             </svg>                                                                                                               
                             </i>
-                            <span class="item-name">{{ __('Logout') }}</span>
+                            <span class="item-name">{{ __('Keluar') }}</span>
                         </a>
                     </form>
                     </li>
@@ -130,7 +139,7 @@
                             <div class="d-flex justify-content-between align-items-center flex-wrap">
                                 <div>
                                     <h1>Blast</h1>
-                                    <p>Blast your message to escalate engagement</p>
+                                    <p>Kirim pesan blast untuk meningkatkan engagement</p>
                                 </div>
                             </div>
                         </div>
@@ -147,20 +156,74 @@
             <div class="card">
                 <div class="card-header d-flex justify-content-between">
                     <div class="header-title">
-                        <h4 class="card-title">Whatsapp Blast</h4>
+                        <h4 class="card-title">Whatsapp Blast
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-question-circle" viewBox="0 0 16 16" data-toggle="modal" data-target="#exampleModalCenteredScrollable" data-bs-toggle="tooltip" data-bs-placement="right" title="Bantuan">
+                            <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/>
+                            <path d="M5.255 5.786a.237.237 0 0 0 .241.247h.825c.138 0 .248-.113.266-.25.09-.656.54-1.134 1.342-1.134.686 0 1.314.343 1.314 1.168 0 .635-.374.927-.965 1.371-.673.489-1.206 1.06-1.168 1.987l.003.217a.25.25 0 0 0 .25.246h.811a.25.25 0 0 0 .25-.25v-.105c0-.718.273-.927 1.01-1.486.609-.463 1.244-.977 1.244-2.056 0-1.511-1.276-2.241-2.673-2.241-1.267 0-2.655.59-2.75 2.286zm1.557 5.763c0 .533.425.927 1.01.927.609 0 1.028-.394 1.028-.927 0-.552-.42-.94-1.029-.94-.584 0-1.009.388-1.009.94z"/>
+                        </svg>
+                        </h4>
                     </div>
-                </div>
+                 </div>
                 <div class="card-body">
-                    <p>Blast your Whatsapp message</p>
-                    <iframe src="https://whatsapp-api-by-me.herokuapp.com/" height="750" scrolling="no" frameborder="0" allowfullscreen=""></iframe>
+                    <iframe src="https://whatsapp-api-by-me.herokuapp.com/" height="500" width="100%" frameborder="0" allowfullscreen=""></iframe>
+                    
+                    <div class="modal fade" id="exampleModalCenteredScrollable" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenteredScrollableTitle" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-scrollable" role="document">
+                        <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="exampleModalCenteredScrollableTitle">Cara Penggunaan Whatsapp Blast</h5>
+                        </div>
+                        <div class="modal-body">
+                            <b>Persiapan File Excel</b>
+                            <div>
+                                1. Siapkan list data Kontak tujuan Anda secara <b>vertikal</b> (berurut kebawah).
+                                <div>2. Letakkan pada kolom sesuai dengan keinginan Anda dan beri nama kolom tersebut <b>Kontak</b>.</div>
+                                <div>3. Format nomor kontak diawali dengan <b>0</b> atau <b>62</b>.</div>
+                                <div>4. Simpan file Excel dengan format <b>.xlsx</b> atau <b>.xls</b>.</div>
+                                <br><img src="{{ asset('/images/cont1.png') }}"> 
+                            </div>
+                            <br><b>Masuk dan Keluar Akun Whatsapp</b>
+                            <div>
+                                5. Pastikan status dalam kondisi <b>Menghubungkan....</b>.
+                                <div>6. Pindai <b>QR Code</b> yang telah tampil.</div>
+                                <div>7. Pastikan status dalam kondisi <b>Whatsapp siap digunakan!</b>.</div>
+                                <div>8. Jika ingin keluar akun, klik tombol <b>Keluar</b>.</div>
+                            </div>
+                            <br><b>Upload File Kontak Tujuan</b>
+                            <div>
+                                9. Klik tombol <b>Choose File</b> untuk menampilkan dialog folder.
+                                <div>10. Pilih file Excel kontak tujuan anda dan klik tombol <b>Open</b>.</div>
+                            </div>
+                            <br><b>Masukkan Pesan</b>
+                            <div>
+                                11. Klik tombol <b>Kirim</b> untuk mengirim pesan blast.
+                                <div>12. Tunggu hingga tampil <b>dialog box</b> bahwa pesan blast berhasil dikirim.</div>
+                            </div>
+                            <br><b>Kirim Pesan</b>
+                            <div>
+                                13. Klik tombol <b>Kirim</b> untuk mengirim pesan blast.
+                                <div>14. Tunggu hingga tampil <b>dialog box</b> bahwa pesan blast berhasil dikirim.</div>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-dismiss="modal">Close</button>
+                        </div>
+                        </div>
+                    </div>
+                    </div>
+                    
+                <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+                <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
+                <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
                 </div>
+
             </div>
         </div>
     </div>
       <footer class="footer">
           <div class="footer-body">
               <div class="right-panel">
-                  ©<script>document.write(new Date().getFullYear())</script> Develop by <b> Muhammad Arienal Haq; Agung Chumaidi </b></a>.
+                  ©<script>document.write(new Date().getFullYear())</script> IT Development <b> Muhammad Arienal Haq; Agung Chumaidi </b></a>.
               </div>
           </div>
       </footer>

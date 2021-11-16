@@ -30,6 +30,10 @@ Route::middleware(['auth:sanctum', 'verified'])->get('/blast.email', function ()
     return view('blast.email');
 })->name('blast.email');
 
+    Route::group(['middleware' => 'auth:sanctum', 'verified'], function() {
+        Route::resource('template', \App\Http\Controllers\TemplateController::class);
+    });
+
     Route::group(['middleware' => 'role:superAdmin', 'prefix' => 'superAdmin', 'as' => 'superAdmin.'], function() {
         Route::resource('users', \App\Http\Controllers\SuperAdmin\UserController::class);
     });

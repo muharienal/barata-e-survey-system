@@ -25,20 +25,20 @@
                            <a href="" class="navbar-brand d-flex align-items-center mb-3">
                               <img src="{{ asset('/images/barata.png') }}" class="img-fluid gradient-main justify-content-center" alt="images">
                            </a><br>
-                           <h2 class="mb-2 text-center">Barata Employee E-Survey</h2>
-                           <p class="text-center">Masuk sebagai Admin untuk melanjutkan</p>
+                           <h4 class="mb-2 text-center">Barata Employee <b>E-Survey</b> System</h4>
+                           <p class="text-center">Masuk sebagai Admin</p>
                            <form method="POST" action="{{ route('login') }}">
                            @csrf
                               <div class="row">
                                  <div class="col-lg-12" >
                                     <div class="form-group">
-                                       <label for="email" class="form-label" value="{{ __('Email') }}">Email</label>
+                                       <label for="email" class="form-label" value="{{ __('Email') }}">Email <span class="text-danger"></span></label>
                                        <input id="email" aria-describedby="email" placeholder=" " class="form-control" type="email" name="email" :value="old('email')" required autofocus>
                                     </div>
                                  </div>
                                  <div class="col-lg-12">
                                     <div class="form-group">
-                                       <label for="password" class="form-label" value="{{ __('Password') }}">Password</label>
+                                       <label for="password" class="form-label" value="{{ __('Password') }}">Password <span class="text-danger"></span></label>
                                        <input id="password" aria-describedby="password" placeholder=" " class="form-control" type="password" name="password" required autocomplete="current-password">
                                     </div>
                                  </div>
@@ -69,3 +69,4 @@
          <script src="{{ asset('/js/hope-ui.js') }}" defer></script>
   </body>
 </html>
+         

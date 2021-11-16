@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-      <title>User Management | Barata Employee E-Survey System</title>
+      <title>Pengguna | Barata Employee E-Survey System</title>
       <link rel="shortcut icon" href="{{ asset('/images/logo.png') }}" />
       <link rel="stylesheet" href="{{ asset('/css/core/libs.min.css') }}" />
       <link rel="stylesheet" href="{{ asset('/css/hope-ui.min.css?v=1.1.0') }}" />
@@ -22,10 +22,10 @@
         </div>
         <div class="sidebar-body pt-0 data-scrollbar">
             <div class="sidebar-list">
-               <ul class="navbar-nav iq-main-menu" id="sidebar-menu">
+                <ul class="navbar-nav iq-main-menu" id="sidebar-menu">
                     <li class="nav-item static-item">
                         <a class="nav-link static-item disabled" href="#" tabindex="-1">
-                            <span class="default-icon">Home</span>
+                            <span class="default-icon">Utama</span>
                             <span class="mini-icon">-</span>
                         </a>
                     </li>
@@ -37,7 +37,7 @@
                                 <path fill-rule="evenodd" clip-rule="evenodd" d="M4.53852 2H7.92449C9.32676 2 10.463 3.14585 10.463 4.55996V7.97452C10.463 9.38864 9.32676 10.5345 7.92449 10.5345H4.53852C3.13626 10.5345 2 9.38864 2 7.97452V4.55996C2 3.14585 3.13626 2 4.53852 2ZM4.53852 13.4655H7.92449C9.32676 13.4655 10.463 14.6114 10.463 16.0255V19.44C10.463 20.8532 9.32676 22 7.92449 22H4.53852C3.13626 22 2 20.8532 2 19.44V16.0255C2 14.6114 3.13626 13.4655 4.53852 13.4655ZM19.4615 13.4655H16.0755C14.6732 13.4655 13.537 14.6114 13.537 16.0255V19.44C13.537 20.8532 14.6732 22 16.0755 22H19.4615C20.8637 22 22 20.8532 22 19.44V16.0255C22 14.6114 20.8637 13.4655 19.4615 13.4655Z" fill="currentColor"></path>
                             </svg>                            
                             </i>
-                            <span class="item-name">{{ __('Dashboard') }}</span>
+                            <span class="item-name">{{ __('Beranda') }}</span>
                         </a>
                     </li>
                     @can('manage-users')
@@ -53,7 +53,7 @@
                                     <path d="M3.32156 13.5127C2.21752 13.7297 1.49225 14.1719 1.19139 14.8167C0.936203 15.3453 0.936203 15.9586 1.19139 16.4872C1.65163 17.4851 3.13531 17.8066 3.71195 17.8885C3.83104 17.9065 3.92595 17.8038 3.91342 17.6832C3.61883 14.9167 5.9621 13.6046 6.56918 13.3029C6.59425 13.2885 6.59962 13.2677 6.59694 13.2542C6.59515 13.2452 6.5853 13.2317 6.5656 13.2299C5.25294 13.2047 3.84358 13.3848 3.32156 13.5127Z" fill="currentColor"></path>
                                 </svg>                            
                             </i>
-                            <span class="item-name">{{ __('User Management') }}</span>
+                            <span class="item-name">{{ __('Pengguna') }}</span>
                         </a>
                     </li>
                     @endif
@@ -81,12 +81,20 @@
                             </svg>                            
                             </i>
                             <span class="item-name">{{ __('Email') }}</span>
+                            <a class="nav-link " aria-current="page" href="{{ route('template.index') }}" :active="request()->routeIs('template.index')">
+                            <i class="icon">
+                            <svg width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">                                
+                                <path opacity="0.4" d="M18.8088 9.021C18.3573 9.021 17.7592 9.011 17.0146 9.011C15.1987 9.011 13.7055 7.508 13.7055 5.675V2.459C13.7055 2.206 13.5036 2 13.253 2H7.96363C5.49517 2 3.5 4.026 3.5 6.509V17.284C3.5 19.889 5.59022 22 8.16958 22H16.0463C18.5058 22 20.5 19.987 20.5 17.502V9.471C20.5 9.217 20.299 9.012 20.0475 9.013C19.6247 9.016 19.1177 9.021 18.8088 9.021Z" fill="currentColor"></path>                                
+                                <path opacity="0.4" d="M16.0842 2.56737C15.7852 2.25637 15.2632 2.47037 15.2632 2.90137V5.53837C15.2632 6.64437 16.1742 7.55437 17.2802 7.55437C17.9772 7.56237 18.9452 7.56437 19.7672 7.56237C20.1882 7.56137 20.4022 7.05837 20.1102 6.75437C19.0552 5.65737 17.1662 3.69137 16.0842 2.56737Z" fill="currentColor"></path>                                <path fill-rule="evenodd" clip-rule="evenodd" d="M8.97398 11.3877H12.359C12.77 11.3877 13.104 11.0547 13.104 10.6437C13.104 10.2327 12.77 9.89868 12.359 9.89868H8.97398C8.56298 9.89868 8.22998 10.2327 8.22998 10.6437C8.22998 11.0547 8.56298 11.3877 8.97398 11.3877ZM8.97408 16.3819H14.4181C14.8291 16.3819 15.1631 16.0489 15.1631 15.6379C15.1631 15.2269 14.8291 14.8929 14.4181 14.8929H8.97408C8.56308 14.8929 8.23008 15.2269 8.23008 15.6379C8.23008 16.0489 8.56308 16.3819 8.97408 16.3819Z" fill="currentColor"></path>                                
+                            </svg>                                                                                 
+                            </i>
+                            <span class="item-name">{{ __('Template Pesan') }}</span>
                         </a>
                     </li>
                     <li><hr class="hr-horizontal"></li>
                     <li class="nav-item static-item">
                         <a class="nav-link static-item disabled" href="#" tabindex="-1">
-                            <span class="default-icon">Account</span>
+                            <span class="default-icon">Akun</span>
                             <span class="mini-icon">-</span>
                         </a>
                     </li>
@@ -102,7 +110,7 @@
                                 <path d="M21.7787 11.4548L18.9329 8.5458C18.6388 8.2458 18.1655 8.2458 17.8723 8.5478C17.5802 8.8498 17.5811 9.3368 17.8743 9.6368L19.4335 11.2298H17.9386H9.54826C9.13434 11.2298 8.79834 11.5748 8.79834 11.9998C8.79834 12.4258 9.13434 12.7698 9.54826 12.7698H19.4335L17.8743 14.3628C17.5811 14.6628 17.5802 15.1498 17.8723 15.4518C18.0194 15.6028 18.2113 15.6788 18.4041 15.6788C18.595 15.6788 18.7868 15.6028 18.9329 15.4538L21.7787 12.5458C21.9199 12.4008 21.9998 12.2048 21.9998 11.9998C21.9998 11.7958 21.9199 11.5998 21.7787 11.4548Z" fill="currentColor"></path>                                
                             </svg>                                                                                                               
                             </i>
-                            <span class="item-name">{{ __('Logout') }}</span>
+                            <span class="item-name">{{ __('Keluar') }}</span>
                         </a>
                     </form>
                     </li>
@@ -128,8 +136,8 @@
                       <div class="col-md-12">
                           <div class="d-flex justify-content-between align-items-center flex-wrap">
                               <div>
-                                  <h1>User Management</h1>
-                                  <p>Manage users in the system</p>
+                                  <h1>Pengguna</h1>
+                                  <p>Buat dan atur pengguna dalam sistem</p>
                               </div>
                           </div>
                       </div>
@@ -147,22 +155,22 @@
             <div class="card">
                 <div class="card-header d-flex justify-content-between">
                     <div class="header-title">
-                        <h4 class="card-title">User Table</h4>
+                        <h4 class="card-title">Tabel Pengguna</h4>
                     </div>
                 </div>
                 <div class="card-body">
-                <a class="btn btn-primary" href="{{ route('superAdmin.users.create') }}">Tambah User</a>
+                <a class="btn btn-primary" href="{{ route('superAdmin.users.create') }}">Tambah Data</a>
                 <div class="card card-default">
     <div class="card-body px-0">
                <div class="table-responsive">
                   <table id="user-list-table" class="table table-striped" role="grid" data-toggle="data-table">
             <thead>
                 <tr>
-                    <th>No</th>
-                    <th>Name</th>
+                    <th style="width:5%">No</th>
+                    <th style="width:20%">Nama</th>
                     <th>Email</th>
-                    <th>Role</th>
-                    <th>Action</th>
+                    <th>Level</th>
+                    <th style="width:15%">Aksi</th>
                 </tr>
             </thead>
             <?php $no = 1 ?>
@@ -182,19 +190,19 @@
                 <div class="flex align-items-center list-user-action">
                                  <a class="btn btn-sm btn-icon btn-warning" data-toggle="tooltip" data-placement="top" title="" data-original-title="Edit" href="{{ route('superAdmin.users.edit', $row) }}">
                                     <span class="btn-inner">
-                                       <svg width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                       <svg width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" data-toggle="modal" data-target="#exampleModalCenteredScrollable" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit data">
                                           <path d="M11.4925 2.78906H7.75349C4.67849 2.78906 2.75049 4.96606 2.75049 8.04806V16.3621C2.75049 19.4441 4.66949 21.6211 7.75349 21.6211H16.5775C19.6625 21.6211 21.5815 19.4441 21.5815 16.3621V12.3341" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
                                           <path fill-rule="evenodd" clip-rule="evenodd" d="M8.82812 10.921L16.3011 3.44799C17.2321 2.51799 18.7411 2.51799 19.6721 3.44799L20.8891 4.66499C21.8201 5.59599 21.8201 7.10599 20.8891 8.03599L13.3801 15.545C12.9731 15.952 12.4211 16.181 11.8451 16.181H8.09912L8.19312 12.401C8.20712 11.845 8.43412 11.315 8.82812 10.921Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
                                           <path d="M15.1655 4.60254L19.7315 9.16854" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
                                        </svg>
                                     </span>
-                                 </a>
+                                </a>
                                  <form method="POST" action="{{ route('superAdmin.users.destroy', $row) }}" style="display: inline-block;">
                                     @csrf
                                     @method('DELETE')
                                     <button class="btn btn-sm btn-icon btn-danger" onclick="return confirm('Hapus Data?')" data-toggle="tooltip" data-placement="top" title="" data-original-title="Delete" href="#">
                                                 <span class="btn-inner">
-                                                <svg width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor">
+                                                <svg width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" data-toggle="modal" data-target="#exampleModalCenteredScrollable" data-bs-toggle="tooltip" data-bs-placement="top" title="Hapus data">
                                                     <path d="M19.3248 9.46826C19.3248 9.46826 18.7818 16.2033 18.4668 19.0403C18.3168 20.3953 17.4798 21.1893 16.1088 21.2143C13.4998 21.2613 10.8878 21.2643 8.27979 21.2093C6.96079 21.1823 6.13779 20.3783 5.99079 19.0473C5.67379 16.1853 5.13379 9.46826 5.13379 9.46826" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
                                                     <path d="M20.708 6.23975H3.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
                                                     <path d="M17.4406 6.23973C16.6556 6.23973 15.9796 5.68473 15.8256 4.91573L15.5826 3.69973C15.4326 3.13873 14.9246 2.75073 14.3456 2.75073H10.1126C9.53358 2.75073 9.02558 3.13873 8.87558 3.69973L8.63258 4.91573C8.47858 5.68473 7.80258 6.23973 7.01758 6.23973" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -217,7 +225,7 @@
       <footer class="footer">
           <div class="footer-body">
               <div class="right-panel">
-                  ©<script>document.write(new Date().getFullYear())</script> Develop by <b> Muhammad Arienal Haq; Agung Chumaidi </b></a>.
+                  ©<script>document.write(new Date().getFullYear())</script> IT Development <b> Muhammad Arienal Haq; Agung Chumaidi </b></a>.
               </div>
           </div>
       </footer>
