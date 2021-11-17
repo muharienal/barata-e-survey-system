@@ -186,7 +186,7 @@
                             </div>
                         </div>
                         <div class="carousel-item">
-                            <h6><b>Jika Email Yang Tertaut Salah</b></h6>
+                            <h6><b>2. Jika Email Yang Tertaut Salah</b></h6>
                             <div>
                                 <li>Klik <b>Avatar Akun</b> untuk menampilkan list email.</li>
                                 <br><img src="{{ asset('/images/tutor/gf2.png') }}" width="350px">
