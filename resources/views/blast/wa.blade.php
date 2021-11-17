@@ -174,37 +174,69 @@
                             <h5 class="modal-title" id="exampleModalCenteredScrollableTitle">Cara Penggunaan Whatsapp Blast</h5>
                         </div>
                         <div class="modal-body">
-                            <b>Persiapan File Excel</b>
+                        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" data-bs-interval="false">
+                        <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <h6><b>1. Persiapkan Kontak Penerima Dalam Excel</b></h6>
                             <div>
-                                1. Siapkan list data Kontak tujuan Anda secara <b>vertikal</b> (berurut kebawah).
-                                <div>2. Letakkan pada kolom sesuai dengan keinginan Anda dan beri nama kolom tersebut <b>Kontak</b>.</div>
-                                <div>3. Format nomor kontak diawali dengan <b>0</b> atau <b>62</b>.</div>
-                                <div>4. Simpan file Excel dengan format <b>.xlsx</b> atau <b>.xls</b>.</div>
-                                <br><img src="{{ asset('/images/cont1.png') }}"> 
-                            </div>
-                            <br><b>Masuk dan Keluar Akun Whatsapp</b>
-                            <div>
-                                5. Pastikan status dalam kondisi <b>Menghubungkan....</b>.
-                                <div>6. Pindai <b>QR Code</b> yang telah tampil.</div>
-                                <div>7. Pastikan status dalam kondisi <b>Whatsapp siap digunakan!</b>.</div>
-                                <div>8. Jika ingin keluar akun, klik tombol <b>Keluar</b>.</div>
-                            </div>
-                            <br><b>Upload File Kontak Tujuan</b>
-                            <div>
-                                9. Klik tombol <b>Choose File</b> untuk menampilkan dialog folder.
-                                <div>10. Pilih file Excel kontak tujuan anda dan klik tombol <b>Open</b>.</div>
-                            </div>
-                            <br><b>Masukkan Pesan</b>
-                            <div>
-                                11. Klik tombol <b>Kirim</b> untuk mengirim pesan blast.
-                                <div>12. Tunggu hingga tampil <b>dialog box</b> bahwa pesan blast berhasil dikirim.</div>
-                            </div>
-                            <br><b>Kirim Pesan</b>
-                            <div>
-                                13. Klik tombol <b>Kirim</b> untuk mengirim pesan blast.
-                                <div>14. Tunggu hingga tampil <b>dialog box</b> bahwa pesan blast berhasil dikirim.</div>
+                                <li>Siapkan list data Kontak penerima secara <b>vertikal</b> (berurut kebawah).</li>
+                                <div><li>Letakkan pada kolom sesuai dengan keinginan dan beri nama kolom tersebut <b>Kontak</b>.</li></div>
+                                <div><li>Format nomor kontak diawali dengan <b>0</b> atau <b>62</b>.</li></div>
+                                <div><li>Simpan file Excel dengan format <b>.xlsx</b> atau <b>.xls</b>.</li></div>
+                                <br><img src="{{ asset('/images/tutor/wa1.png') }}" width="325px"> 
                             </div>
                         </div>
+                        <div class="carousel-item">
+                            <h6><b>2. Masuk dan Keluar Akun Whatsapp</b></h6>
+                            <div>
+                                <li>Pastikan status dalam kondisi <b>QR Code received, scan please!</b></li>
+                                <br><img src="{{ asset('/images/tutor/wa2.png') }}" width="175px">
+                                <div><br><li>Pindai <b>QR Code</b> yang telah tampil menggunakan <b>Linked Device</b> pada aplikasi <b>Whatsapp mobile</b>.</li></div>
+                                <div><br><li>Pastikan kembali status dalam kondisi <b>Whatsapp is ready!</b></li></div>
+                                <img src="{{ asset('/images/tutor/wa4.png') }}" width="375px">
+                                <div><br><li>Jika ingin keluar akun, pilih menu <b>Linked Device</b> pada aplikasi <b>Whatsapp mobile</b> dan tekan tombol <b>Logout</b>.</li></div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <h6><b>3. Upload File Kontak Tujuan</b></h6>
+                            <div>
+                                <li>Klik tombol <b>Choose File</b> untuk menampilkan dialog folder.</li>
+                                <br><img src="{{ asset('/images/tutor/wa6.png') }}" width="375px">
+                                <div><br><li>Pilih file Excel kontak penerima dan klik tombol <b>Open</b>.</li></div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <h6><b>4. Masukkan Pesan</b></h6>
+                            <div>
+                                <li>Masukan pesan pada <b>kolom text</b> yang telah ditampilkan.</li>
+                                <div><li>Anda juga bisa menggunakan <b>Template Pesan</b> dan lakukan salin data.</li></div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <h6><b>5. Kirim Pesan</b></h6>
+                            <div>
+                                <li>Klik tombol <b>Kirim</b> untuk mengirim pesan blast.</li>
+                                <div><li>Tunggu dan cek pada aplikasi <b>Whatsapp mobile</b>, apakah pesan blast telah terkirim.</li></div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <h6><b>6. Reset Form</b></h6>
+                            <div>
+                                <li>Tekan tombol <b>Reset</b> untuk melakukan set ulang pada form yang telah terisi.</li>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    </div>
+                    <div class="d-flex justify-content-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-caret-left" viewBox="0 0 16 16" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                            <path d="M10 12.796V3.204L4.519 8 10 12.796zm-.659.753-5.48-4.796a1 1 0 0 1 0-1.506l5.48-4.796A1 1 0 0 1 11 3.204v9.592a1 1 0 0 1-1.659.753z"/>
+                        </svg>
+                        <br>           
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-caret-right" viewBox="0 0 16 16" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                            <path d="M6 12.796V3.204L11.481 8 6 12.796zm.659.753 5.48-4.796a1 1 0 0 0 0-1.506L6.66 2.451C6.011 1.885 5 2.345 5 3.204v9.592a1 1 0 0 0 1.659.753z"/>
+                        </svg>                                                                              
+                    </div><br>
                         <div class="modal-footer">
                             <button type="button" class="btn btn-danger" data-dismiss="modal">Close</button>
                         </div>

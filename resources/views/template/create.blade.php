@@ -167,15 +167,15 @@
         <p class="alert alert-danger">{{ $err }}</p>
         @endforeach
         @endif
-        <form action="{{ route('template.store') }}" method="POST">
+        <form action="{{ route('template.store') }}" method="POST" id="frm1">
             @csrf
             <div class="form-group">
                 <label>Pesan <span class="text-danger"></span></label>
                 <textarea class="form-control" type="text" name="message" rows="11"><?php echo old('message') ?></textarea>
             </div>
             <br><div class="form-group">
+                <a class="btn btn-danger" onclick="formReset()" value="Reset form">Reset</a>
                 <button class="btn btn-success">Simpan</button>
-                <a class="btn btn-danger" href="{{ route('template.index') }}">Kembali</a>
             </div>
         </form>
     </div>
@@ -202,5 +202,11 @@
         <script src="{{ asset('/js/plugins/setting.js') }}"></script>
         <script src="{{ asset('/js/plugins/form-wizard.js') }}"></script>
         <script src="{{ asset('/js/hope-ui.js') }}" defer></script>
+        <script>
+            function formReset()
+            {
+            document.getElementById("frm1").reset();
+            }
+        </script>
   </body>
 </html>

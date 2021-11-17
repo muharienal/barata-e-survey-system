@@ -167,7 +167,7 @@
         <p class="alert alert-danger">{{ $err }}</p>
         @endforeach
         @endif
-        <form action="{{ route('superAdmin.users.store') }}" method="POST">
+        <form action="{{ route('superAdmin.users.store') }}" method="POST" id="frm1">
             @csrf
             <div class="form-group">
                 <label>Nama <span class="text-danger"></span></label>
@@ -194,8 +194,8 @@
                 </select>
             </div>
             <br><div class="form-group">
+                <a class="btn btn-danger" onclick="formReset()" value="Reset form">Reset</a>
                 <button class="btn btn-success">Simpan</button>
-                <a class="btn btn-danger" href="{{ route('superAdmin.users.index') }}">Kembali</a>
             </div>
         </form>
     </div>
@@ -222,5 +222,11 @@
         <script src="{{ asset('/js/plugins/setting.js') }}"></script>
         <script src="{{ asset('/js/plugins/form-wizard.js') }}"></script>
         <script src="{{ asset('/js/hope-ui.js') }}" defer></script>
+        <script>
+            function formReset()
+            {
+            document.getElementById("frm1").reset();
+            }
+        </script>
   </body>
 </html>
