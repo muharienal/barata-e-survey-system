@@ -8,8 +8,37 @@
       <link rel="stylesheet" href="{{ asset('/css/core/libs.min.css') }}" />
       <link rel="stylesheet" href="{{ asset('/css/hope-ui.min.css?v=1.1.0') }}" />
       <link rel="stylesheet" href="{{ asset('/css/custom.min.css?v=1.1.0') }}" />
-      <link rel="stylesheet" href="{{ asset('/css/rtl.min.css') }}"/>
-  </head>
+      <style>
+        .btnx {
+            display: inline-block;
+            font-weight: 400;
+            line-height: 1.5;
+            color: #575757;
+            text-align: center;
+            vertical-align: middle;
+            cursor: pointer;
+            -webkit-user-select: none;
+                -moz-user-select: none;
+                -ms-user-select: none;
+                    user-select: none;
+            background-color: transparent;
+            border: 1px solid transparent;
+            padding: 0.5rem 1.5rem;
+            font-size: 1rem;
+            -webkit-border-radius: 0.25rem;
+                    border-radius: 0.25rem;
+            -webkit-transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, -webkit-box-shadow 0.15s ease-in-out;
+            transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, -webkit-box-shadow 0.15s ease-in-out;
+            -o-transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+            transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+            transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out, -webkit-box-shadow 0.15s ease-in-out; 
+            background-color: #312783;
+        }
+        .btn-1:hover {
+            background-color: #005d9a;
+        }
+</style>
+    </head>
   <body class="  ">
     <div id="loading">
       <div class="loader simple-loader"></div>
@@ -25,7 +54,7 @@
                 <ul class="navbar-nav iq-main-menu" id="sidebar-menu">
                     <li class="nav-item static-item">
                         <a class="nav-link static-item disabled" href="#" tabindex="-1">
-                            <span class="default-icon">Utama</span>
+                            <span class="default-icon" style="color:#575757; font-family: arial;"><b>Utama</b></span>
                             <span class="mini-icon">-</span>
                         </a>
                     </li>
@@ -37,12 +66,12 @@
                                 <path fill-rule="evenodd" clip-rule="evenodd" d="M4.53852 2H7.92449C9.32676 2 10.463 3.14585 10.463 4.55996V7.97452C10.463 9.38864 9.32676 10.5345 7.92449 10.5345H4.53852C3.13626 10.5345 2 9.38864 2 7.97452V4.55996C2 3.14585 3.13626 2 4.53852 2ZM4.53852 13.4655H7.92449C9.32676 13.4655 10.463 14.6114 10.463 16.0255V19.44C10.463 20.8532 9.32676 22 7.92449 22H4.53852C3.13626 22 2 20.8532 2 19.44V16.0255C2 14.6114 3.13626 13.4655 4.53852 13.4655ZM19.4615 13.4655H16.0755C14.6732 13.4655 13.537 14.6114 13.537 16.0255V19.44C13.537 20.8532 14.6732 22 16.0755 22H19.4615C20.8637 22 22 20.8532 22 19.44V16.0255C22 14.6114 20.8637 13.4655 19.4615 13.4655Z" fill="currentColor"></path>
                             </svg>                            
                             </i>
-                            <span class="item-name">{{ __('Beranda') }}</span>
+                            <span class="item-name" style="color:#575757; font-family: arial;">{{ __('Beranda') }}</span>
                         </a>
                     </li>
                     @can('manage-users')
                     <li class="nav-item">
-                        <a class="nav-link " aria-current="page" href="{{ route('superAdmin.users.index') }}" :active="request()->routeIs('superAdmin.users.index')">
+                        <a style="background-color: #ec6608;" class="nav-link active" aria-current="page" href="{{ route('superAdmin.users.index') }}" :active="request()->routeIs('superAdmin.users.index')">
                             <i class="icon">
                                 <svg width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M11.9488 14.54C8.49884 14.54 5.58789 15.1038 5.58789 17.2795C5.58789 19.4562 8.51765 20.0001 11.9488 20.0001C15.3988 20.0001 18.3098 19.4364 18.3098 17.2606C18.3098 15.084 15.38 14.54 11.9488 14.54Z" fill="currentColor"></path>
@@ -53,14 +82,14 @@
                                     <path d="M3.32156 13.5127C2.21752 13.7297 1.49225 14.1719 1.19139 14.8167C0.936203 15.3453 0.936203 15.9586 1.19139 16.4872C1.65163 17.4851 3.13531 17.8066 3.71195 17.8885C3.83104 17.9065 3.92595 17.8038 3.91342 17.6832C3.61883 14.9167 5.9621 13.6046 6.56918 13.3029C6.59425 13.2885 6.59962 13.2677 6.59694 13.2542C6.59515 13.2452 6.5853 13.2317 6.5656 13.2299C5.25294 13.2047 3.84358 13.3848 3.32156 13.5127Z" fill="currentColor"></path>
                                 </svg>                            
                             </i>
-                            <span class="item-name">{{ __('Pengguna') }}</span>
+                            <span class="item-name" style="color:white; font-family: arial;">{{ __('Pengguna') }}</span>
                         </a>
                     </li>
                     @endif
                     <li><hr class="hr-horizontal"></li>
                     <li class="nav-item static-item">
                         <a class="nav-link static-item disabled" href="#" tabindex="-1">
-                            <span class="default-icon">Blast</span>
+                            <span class="default-icon" style="color:#575757; font-family: arial;"><b>Blast</b></span>
                             <span class="mini-icon">-</span>
                         </a>
                     </li>
@@ -72,7 +101,7 @@
                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M11.9807 13.2901C11.2707 13.2801 10.7007 12.7101 10.7007 12.0001C10.7007 11.3001 11.2807 10.7201 11.9807 10.7301C12.6907 10.7301 13.2607 11.3001 13.2607 12.0101C13.2607 12.7101 12.6907 13.2901 11.9807 13.2901ZM7.37033 13.2901C6.67033 13.2901 6.09033 12.7101 6.09033 12.0101C6.09033 11.3001 6.66033 10.7301 7.37033 10.7301C8.08033 10.7301 8.65033 11.3001 8.65033 12.0101C8.65033 12.7101 8.08033 13.2801 7.37033 13.2901ZM15.3105 12.0101C15.3105 12.7101 15.8805 13.2901 16.5905 13.2901C17.3005 13.2901 17.8705 12.7101 17.8705 12.0101C17.8705 11.3001 17.3005 10.7301 16.5905 10.7301C15.8805 10.7301 15.3105 11.3001 15.3105 12.0101Z" fill="currentColor"></path>
                                 </svg>                                                                                   
                             </i>
-                            <span class="item-name">{{ __('Whatsapp') }}</span>
+                            <span class="item-name" style="color:#575757; font-family: arial;">{{ __('Whatsapp') }}</span>
                             <a class="nav-link " aria-current="page" href="{{ route('blast.email') }}" :active="request()->routeIs('blast.email')">
                             <i class="icon">
                             <svg width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -80,7 +109,7 @@
                                 <path d="M21.4759 5.67351C20.6099 4.04151 18.9059 2.99951 17.0299 2.99951H7.04988C5.17388 2.99951 3.46988 4.04151 2.60388 5.67351C2.40988 6.03851 2.50188 6.49351 2.82488 6.75151L10.2499 12.6905C10.7699 13.1105 11.3999 13.3195 12.0299 13.3195C12.0339 13.3195 12.0369 13.3195 12.0399 13.3195C12.0429 13.3195 12.0469 13.3195 12.0499 13.3195C12.6799 13.3195 13.3099 13.1105 13.8299 12.6905L21.2549 6.75151C21.5779 6.49351 21.6699 6.03851 21.4759 5.67351Z" fill="currentColor"></path>
                             </svg>                            
                             </i>
-                            <span class="item-name">{{ __('Email') }}</span>
+                            <span class="item-name" style="color:#575757; font-family: arial;">{{ __('Email') }}</span>
                             <a class="nav-link " aria-current="page" href="{{ route('template.index') }}" :active="request()->routeIs('template.index')">
                             <i class="icon">
                             <svg width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">                                
@@ -88,13 +117,13 @@
                                 <path opacity="0.4" d="M16.0842 2.56737C15.7852 2.25637 15.2632 2.47037 15.2632 2.90137V5.53837C15.2632 6.64437 16.1742 7.55437 17.2802 7.55437C17.9772 7.56237 18.9452 7.56437 19.7672 7.56237C20.1882 7.56137 20.4022 7.05837 20.1102 6.75437C19.0552 5.65737 17.1662 3.69137 16.0842 2.56737Z" fill="currentColor"></path>                                <path fill-rule="evenodd" clip-rule="evenodd" d="M8.97398 11.3877H12.359C12.77 11.3877 13.104 11.0547 13.104 10.6437C13.104 10.2327 12.77 9.89868 12.359 9.89868H8.97398C8.56298 9.89868 8.22998 10.2327 8.22998 10.6437C8.22998 11.0547 8.56298 11.3877 8.97398 11.3877ZM8.97408 16.3819H14.4181C14.8291 16.3819 15.1631 16.0489 15.1631 15.6379C15.1631 15.2269 14.8291 14.8929 14.4181 14.8929H8.97408C8.56308 14.8929 8.23008 15.2269 8.23008 15.6379C8.23008 16.0489 8.56308 16.3819 8.97408 16.3819Z" fill="currentColor"></path>                                
                             </svg>                                                                                 
                             </i>
-                            <span class="item-name">{{ __('Template Pesan') }}</span>
+                            <span class="item-name" style="color:#575757; font-family: arial;">{{ __('Template Pesan') }}</span>
                         </a>
                     </li>
                     <li><hr class="hr-horizontal"></li>
                     <li class="nav-item static-item">
                         <a class="nav-link static-item disabled" href="#" tabindex="-1">
-                            <span class="default-icon">Akun</span>
+                            <span class="default-icon" style="color:#575757; font-family: arial;"><b>Akun</b></span>
                             <span class="mini-icon">-</span>
                         </a>
                     </li>
@@ -110,7 +139,7 @@
                                 <path d="M21.7787 11.4548L18.9329 8.5458C18.6388 8.2458 18.1655 8.2458 17.8723 8.5478C17.5802 8.8498 17.5811 9.3368 17.8743 9.6368L19.4335 11.2298H17.9386H9.54826C9.13434 11.2298 8.79834 11.5748 8.79834 11.9998C8.79834 12.4258 9.13434 12.7698 9.54826 12.7698H19.4335L17.8743 14.3628C17.5811 14.6628 17.5802 15.1498 17.8723 15.4518C18.0194 15.6028 18.2113 15.6788 18.4041 15.6788C18.595 15.6788 18.7868 15.6028 18.9329 15.4538L21.7787 12.5458C21.9199 12.4008 21.9998 12.2048 21.9998 11.9998C21.9998 11.7958 21.9199 11.5998 21.7787 11.4548Z" fill="currentColor"></path>                                
                             </svg>                                                                                                               
                             </i>
-                            <span class="item-name">{{ __('Keluar') }}</span>
+                            <span class="item-name" style="color:#575757; font-family: arial;">{{ __('Keluar') }}</span>
                         </a>
                     </form>
                     </li>
@@ -136,15 +165,15 @@
                       <div class="col-md-12">
                           <div class="d-flex justify-content-between align-items-center flex-wrap">
                               <div>
-                                  <h1>Pengguna</h1>
-                                  <p>Buat dan atur pengguna dalam sistem</p>
+                                  <h1 style="color:white; font-family: arial;"><b>Pengguna</b></h1>
+                                  <h6 style="color:white; font-family: arial;">Manajemen pengguna dalam sistem</h6>
                               </div>
                           </div>
                       </div>
                   </div>
               </div>
               <div class="iq-header-img">
-                  <img src="{{ asset('/images/dashboard/top-header.png') }}" alt="header" class="img-fluid w-100 h-100 animated-scaleX">
+                  <img src="{{ asset('/images/dashboard/top-header.png') }}" alt="header" class="img-fluid w-100 h-100">
               </div>
           </div>
       </div>
@@ -155,31 +184,38 @@
             <div class="card">
                 <div class="card-header d-flex justify-content-between">
                     <div class="header-title">
-                        <h4 class="card-title">Tabel Pengguna</h4>
+                        <h4 class="card-title" style="color:black; font-family: arial;">Tabel Pengguna</h4>
                     </div>
                 </div>
                 <div class="card-body">
-                <a class="btn btn-primary" href="{{ route('superAdmin.users.create') }}">Tambah Data</a>
+                <a style="color:white; font-family: arial;"class="btnx btn-1" href="{{ route('superAdmin.users.create') }}">
+                <span class="btn-inner">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-person-plus" viewBox="0 0 16 16">
+                    <path d="M6 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm4 8c0 1-1 1-1 1H1s-1 0-1-1 1-4 6-4 6 3 6 4zm-1-.004c-.001-.246-.154-.986-.832-1.664C9.516 10.68 8.289 10 6 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10z"/>
+                    <path fill-rule="evenodd" d="M13.5 5a.5.5 0 0 1 .5.5V7h1.5a.5.5 0 0 1 0 1H14v1.5a.5.5 0 0 1-1 0V8h-1.5a.5.5 0 0 1 0-1H13V5.5a.5.5 0 0 1 .5-.5z"/>
+                    </svg>
+                </span>
+                Tambah Data</a>
                 <div class="card card-default">
-    <div class="card-body px-0">
-               <div class="table-responsive">
-                  <table id="user-list-table" class="table table-striped" role="grid" data-toggle="data-table">
+        <div class="card-body px-0">
+               <div style="color:#575757; font-family: arial;" class="table-responsive">
+                  <table id="user-list-table" class="table table-striped" role="grid">
             <thead>
                 <tr>
-                    <th style="width:5%">No</th>
-                    <th style="width:20%">Nama</th>
-                    <th>Email</th>
-                    <th>Level</th>
-                    <th style="width:15%">Aksi</th>
+                    <th style="width:5%; color:#575757; font-family: arial;"><b>No</b></th>
+                    <th style="width:20%; color:#575757; font-family: arial;"><b>Nama</b></th>
+                    <th style="color:#575757; font-family: arial;"><b>Email</b></th>
+                    <th style="color:#575757; font-family: arial;"><b>Level</b></th>
+                    <th style="width:15%; color:#575757; font-family: arial;"><b>Aksi</b></th>
                 </tr>
             </thead>
             <?php $no = 1 ?>
             @foreach($rows as $row)
             <tr>
-                <td>{{ $no++ }}</td>
-                <td>{{ $row->name }}</td>
-                <td>{{ $row->email }}</td>
-                <td>
+                <td style="color:#575757; font-family: arial;">{{ $no++ }}</td>
+                <td style="color:#575757; font-family: arial;">{{ $row->name }}</td>
+                <td style="color:#575757; font-family: arial;">{{ $row->email }}</td>
+                <td style="color:#575757; font-family: arial;">
                     <?php if ($row->role_id == 1) : ?>
                         <span> Super Admin</span>
                     <?php elseif ($row->role_id == 2) : ?>
@@ -190,7 +226,7 @@
                 <div class="flex align-items-center list-user-action">
                                  <a class="btn btn-sm btn-icon btn-warning" data-toggle="tooltip" data-placement="top" title="" data-original-title="Edit" href="{{ route('superAdmin.users.edit', $row) }}">
                                     <span class="btn-inner">
-                                       <svg width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" data-toggle="modal" data-target="#exampleModalCenteredScrollable" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit data">
+                                       <svg width="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" data-toggle="modal" data-target="#exampleModalCenteredScrollable" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit data">
                                           <path d="M11.4925 2.78906H7.75349C4.67849 2.78906 2.75049 4.96606 2.75049 8.04806V16.3621C2.75049 19.4441 4.66949 21.6211 7.75349 21.6211H16.5775C19.6625 21.6211 21.5815 19.4441 21.5815 16.3621V12.3341" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
                                           <path fill-rule="evenodd" clip-rule="evenodd" d="M8.82812 10.921L16.3011 3.44799C17.2321 2.51799 18.7411 2.51799 19.6721 3.44799L20.8891 4.66499C21.8201 5.59599 21.8201 7.10599 20.8891 8.03599L13.3801 15.545C12.9731 15.952 12.4211 16.181 11.8451 16.181H8.09912L8.19312 12.401C8.20712 11.845 8.43412 11.315 8.82812 10.921Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
                                           <path d="M15.1655 4.60254L19.7315 9.16854" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -202,7 +238,7 @@
                                     @method('DELETE')
                                     <button class="btn btn-sm btn-icon btn-danger" onclick="return confirm('Hapus Data?')" data-toggle="tooltip" data-placement="top" title="" data-original-title="Delete" href="#">
                                                 <span class="btn-inner">
-                                                <svg width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" data-toggle="modal" data-target="#exampleModalCenteredScrollable" data-bs-toggle="tooltip" data-bs-placement="top" title="Hapus data">
+                                                <svg width="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" data-toggle="modal" data-target="#exampleModalCenteredScrollable" data-bs-toggle="tooltip" data-bs-placement="top" title="Hapus data">
                                                     <path d="M19.3248 9.46826C19.3248 9.46826 18.7818 16.2033 18.4668 19.0403C18.3168 20.3953 17.4798 21.1893 16.1088 21.2143C13.4998 21.2613 10.8878 21.2643 8.27979 21.2093C6.96079 21.1823 6.13779 20.3783 5.99079 19.0473C5.67379 16.1853 5.13379 9.46826 5.13379 9.46826" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
                                                     <path d="M20.708 6.23975H3.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
                                                     <path d="M17.4406 6.23973C16.6556 6.23973 15.9796 5.68473 15.8256 4.91573L15.5826 3.69973C15.4326 3.13873 14.9246 2.75073 14.3456 2.75073H10.1126C9.53358 2.75073 9.02558 3.13873 8.87558 3.69973L8.63258 4.91573C8.47858 5.68473 7.80258 6.23973 7.01758 6.23973" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -222,10 +258,10 @@
             </div>
         </div>
     </div>
-      <footer class="footer">
+    <footer class="footer">
           <div class="footer-body">
-              <div class="right-panel">
-                  ©<script>document.write(new Date().getFullYear())</script> IT Development <b> Muhammad Arienal Haq; Agung Chumaidi </b></a>.
+              <div class="right-panel" style="color:#575757; font-family: arial;">
+                  © <script>document.write(new Date().getFullYear())</script> IT Development <b> Muhammad Arienal Haq; Agung Chumaidi </b></a>.
               </div>
           </div>
       </footer>
