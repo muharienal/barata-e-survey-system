@@ -7,7 +7,7 @@
 3. Designed and modeled a database
 4. Managed databases using PostgreSQL.
 
-#### This project was built using PHP Laravel and Node.js and in this repository, there are some documentation during the project to completion, including:
+#### This project was built using PHP Laravel and Node.js and in this repository, there are some documents during the project to completion, including:
 1. SRS (Software Requirement Specification)
 2. UAT (User Acceptance Testing)
 3. User Manual atau Petunjuk Penggunaan.
