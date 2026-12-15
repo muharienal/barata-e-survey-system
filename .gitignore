@@ -11,3 +11,9 @@ Homestead.json
 Homestead.yaml
 npm-debug.log
 yarn-error.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
