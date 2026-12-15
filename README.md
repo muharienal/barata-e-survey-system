@@ -79,8 +79,8 @@ The project was delivered in **2 months** by a team of 2 using **Scrum**. I work
 ### Installation
 
 ```bash
-git clone https://github.com/muharienal/barata-final-project.git
-cd barata-final-project
+git clone https://github.com/muharienal/barata-e-survey-system.git
+cd barata-e-survey-system
 
 composer install
 npm install && npm run dev
